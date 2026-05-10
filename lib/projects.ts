@@ -14,7 +14,7 @@ export const projects: Project[] = [
     description:
       "UsageBoard plugins aggregating Claude Code · Gemini · Codex CLI token usage into one macOS menu-bar dashboard.",
     tech: ["Python", "Swift", "macOS"],
-    url: "https://github.com/uniStark/TokenUsed",
+    url: "https://github.com/uniStark/token-used",
     meta: "v0.1.0",
   },
   {
@@ -50,7 +50,7 @@ export const projects: Project[] = [
     description:
       "A next-gen TypeScript todo list — opinionated, minimal, fast.",
     tech: ["TypeScript", "Next.js"],
-    url: "https://github.com/uniStark/Todos",
+    url: "https://github.com/uniStark/todos",
     meta: "★ 4",
   },
 ];
