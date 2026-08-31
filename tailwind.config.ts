@@ -8,15 +8,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#000000",
+        bg: "#030403",
         ink: {
-          primary: "#FFFFFF",
-          muted: "#A1A1A6",
-          dim: "#6E6E73",
+          primary: "#F4F5F0",
+          muted: "rgba(244,245,240,0.66)",
+          dim: "rgba(244,245,240,0.38)",
         },
-        accent: "#5EEAD4",
-        card: "#0A0A0A",
-        elev: "#0F0F11",
+        accent: "#7CE0D3",
+        card: "#0A0B0A",
+        elev: "#101210",
       },
       fontFamily: {
         sans: [

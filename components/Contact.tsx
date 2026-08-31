@@ -14,89 +14,107 @@ const channels: Channel[] = [
     label: "Email",
     value: "beammstark@gmail.com",
     href: "mailto:beammstark@gmail.com",
-    note: "Best way to reach. I read every message.",
-  },
-  {
-    label: "Twitter / 𝕏",
-    value: "@0xuniStark",
-    href: "https://x.com/0xuniStark",
-    note: "Half-baked thoughts and ship logs.",
+    note: "Best for ideas, roles, and collaborations.",
   },
   {
     label: "GitHub",
-    value: "uniStark",
+    value: "@uniStark",
     href: "https://github.com/uniStark",
-    note: "Source of truth — code, taps, releases.",
+    note: "The source of truth for shipped work.",
+  },
+  {
+    label: "X / Twitter",
+    value: "@0xuniStark",
+    href: "https://x.com/0xuniStark",
+    note: "Build notes, experiments, and loose thoughts.",
   },
   {
     label: "Vercel",
     value: "Live deployments",
     href: "https://vercel.com/beammstark-2268",
-    note: "This site & the live tools.",
+    note: "The systems behind this little launchpad.",
   },
 ];
 
 export default function Contact() {
   return (
-    <section
-      id="contact"
-      className="px-6 md:px-10 py-24 md:py-32 border-t border-white/[0.06]"
-    >
-      <div className="max-w-[1280px] mx-auto">
-        <div className="grid grid-cols-12 gap-8 md:gap-12 mb-12 md:mb-16">
-          <h2 className="col-span-12 md:col-span-4 font-mono text-[10px] uppercase tracking-[0.3em] text-ink-dim">
-            // Contact
-          </h2>
-          <p className="col-span-12 md:col-span-8 text-3xl md:text-5xl font-light tracking-[-0.02em] leading-[1.1] text-balance">
-            Have an idea, a role, or just want to{" "}
-            <span className="text-accent">say hi</span>?
-            <br />
-            <span className="text-ink-muted">
-              Pick a channel — I&apos;ll write back.
-            </span>
-          </p>
-        </div>
+    <section id="contact" className="border-t hairline bg-[#050605]">
+      <div className="site-gutter section-pad">
+        <div className="site-shell">
+          <motion.div
+            initial={{ opacity: 0, y: 22 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-12%" }}
+            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+            className="grid gap-8 md:grid-cols-12 md:gap-12"
+          >
+            <div className="md:col-span-4">
+              <span className="section-kicker">05 / Open channel</span>
+              <p className="mt-6 max-w-xs font-mono text-[10px] uppercase leading-relaxed tracking-[0.17em] text-white/42">
+                Mission control is online
+                <br />
+                UTC+08 · China
+              </p>
+            </div>
+            <div className="md:col-span-8">
+              <h2 className="max-w-4xl text-balance text-[clamp(2.8rem,7vw,6.8rem)] font-medium leading-[0.92] tracking-[-0.055em]">
+                Have a mission in mind?
+                <span className="text-[var(--signal)]"> Let&apos;s talk.</span>
+              </h2>
+              <p className="mt-7 max-w-xl text-pretty text-base leading-relaxed text-white/60 md:text-lg">
+                I&apos;m open to ambitious AI products, thoughtful teams, and
+                collaborations that turn a rough idea into something people
+                can use.
+              </p>
+            </div>
+          </motion.div>
 
-        <ul className="grid grid-cols-1 md:grid-cols-2 border border-white/[0.06] rounded-2xl overflow-hidden bg-card">
-          {channels.map((c, i) => (
-            <motion.li
-              key={c.label}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-40px" }}
-              transition={{ duration: 0.45, delay: i * 0.06 }}
-              className={[
-                i < channels.length - 2 ? "md:border-b" : "",
-                i % 2 === 0 ? "md:border-r" : "",
-                "border-white/[0.06] border-b last:border-b-0 md:last:border-b",
-              ].join(" ")}
-            >
-              <a
-                href={c.href}
-                target={c.href.startsWith("http") ? "_blank" : undefined}
-                rel={
-                  c.href.startsWith("http")
-                    ? "noopener noreferrer"
-                    : undefined
-                }
-                className="group block p-7 md:p-10 hover:bg-elev transition-colors duration-300"
+          <ul className="mt-14 grid border border-white/[0.12] md:mt-20 md:grid-cols-2">
+            {channels.map((channel, index) => (
+              <motion.li
+                key={channel.label}
+                initial={{ opacity: 0, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-8%" }}
+                transition={{
+                  duration: 0.55,
+                  delay: index * 0.06,
+                  ease: [0.16, 1, 0.3, 1],
+                }}
+                className={[
+                  "border-white/[0.12]",
+                  index < channels.length - 1 ? "border-b" : "",
+                  index % 2 === 0 ? "md:border-r" : "",
+                  index >= channels.length - 2 ? "md:border-b-0" : "",
+                ].join(" ")}
               >
-                <div className="flex items-baseline justify-between mb-3">
-                  <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-ink-dim">
-                    {c.label}
-                  </span>
-                  <span className="text-ink-dim group-hover:text-accent transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
-                    ↘
-                  </span>
-                </div>
-                <div className="text-2xl md:text-3xl font-light tracking-[-0.015em] mb-2 group-hover:text-accent transition-colors duration-300">
-                  {c.value}
-                </div>
-                <div className="text-sm text-ink-muted">{c.note}</div>
-              </a>
-            </motion.li>
-          ))}
-        </ul>
+                <a
+                  href={channel.href}
+                  target={channel.href.startsWith("http") ? "_blank" : undefined}
+                  rel={
+                    channel.href.startsWith("http")
+                      ? "noopener noreferrer"
+                      : undefined
+                  }
+                  className="group block min-h-52 p-6 transition-colors duration-300 hover:bg-white/[0.045] md:p-8"
+                >
+                  <div className="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.2em] text-white/[0.42]">
+                    <span>{channel.label}</span>
+                    <span className="text-lg text-white/50 transition duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[var(--signal)]">
+                      ↗
+                    </span>
+                  </div>
+                  <div className="mt-9 text-2xl font-medium tracking-[-0.04em] text-white/90 transition-colors duration-300 group-hover:text-[var(--signal)] md:text-3xl">
+                    {channel.value}
+                  </div>
+                  <p className="mt-3 text-sm leading-relaxed text-white/[0.45]">
+                    {channel.note}
+                  </p>
+                </a>
+              </motion.li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

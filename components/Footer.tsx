@@ -1,15 +1,18 @@
 export default function Footer() {
   const year = new Date().getFullYear();
+
   return (
-    <footer className="px-6 md:px-10 py-10 md:py-12 border-t border-white/[0.06]">
-      <div className="max-w-[1280px] mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.25em] text-ink-dim">
-        <div>
-          © {year} Stark <span className="text-ink-dim/60 mx-1">·</span> Crafted
-          on macOS
-        </div>
-        <div className="flex items-center gap-2">
-          <span className="size-1.5 rounded-full bg-accent animate-pulse-soft" />
-          Powered by Vercel
+    <footer className="border-t hairline bg-[#030403]">
+      <div className="site-gutter py-8 md:py-10">
+        <div className="site-shell flex flex-col gap-5 font-mono text-[9px] uppercase tracking-[0.2em] text-white/[0.38] sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            © {year} Adrian Stark <span className="mx-2 text-white/20">/</span>{" "}
+            Built in China
+          </div>
+          <div className="flex items-center gap-2">
+            <span className="size-1.5 rounded-full bg-[var(--signal)] signal-glow" />
+            Systems nominal
+          </div>
         </div>
       </div>
     </footer>

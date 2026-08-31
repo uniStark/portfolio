@@ -5,52 +5,61 @@ export type Project = {
   tech: string[];
   url: string;
   meta?: string;
+  image?: string;
+  eyebrow?: string;
 };
 
 export const projects: Project[] = [
   {
     num: "01",
-    name: "TokenUsed",
+    name: "fast-resume",
     description:
-      "UsageBoard plugins aggregating Claude Code · Gemini · Codex CLI token usage into one macOS menu-bar dashboard.",
-    tech: ["Python", "Swift", "macOS"],
-    url: "https://github.com/uniStark/token-used",
-    meta: "v0.1.0",
+      "A fast TUI that indexes and searches coding-agent conversations, then resumes the right session.",
+    tech: ["Python", "Tantivy", "TUI"],
+    url: "https://github.com/uniStark/fast-resume",
+    meta: "CLI / TUI",
+    image: "/projects/fast-resume.png",
+    eyebrow: "Unified agent session search",
   },
   {
     num: "02",
-    name: "openwaner",
+    name: "Todos",
     description:
-      "Open blueprint for a local AI chief-of-staff with persona routing, memory layers, and safe execution rules.",
-    tech: ["AI", "Concept"],
-    url: "https://github.com/uniStark/openwaner",
-    meta: "Vision",
+      "A polished full-stack task system with AI assistance, analytics, PWA support, and secure multi-user workflows.",
+    tech: ["Next.js", "TypeScript", "SQLite"],
+    url: "https://github.com/uniStark/todos",
+    meta: "Full-stack PWA",
+    image: "/projects/todos-og.png",
+    eyebrow: "Focused task operations",
   },
   {
     num: "03",
-    name: "get-jobs-boss",
+    name: "GitProfileLens",
     description:
-      "Auto-apply on Boss直聘 — one of a small get-jobs-* family covering Lagou, 51job, Boss.",
-    tech: ["Java", "Automation"],
-    url: "https://github.com/uniStark/get-jobs-boss",
-    meta: "★ 56",
+      "A transparent GitHub portfolio audit that turns public profile gaps into prioritized, actionable improvements.",
+    tech: ["JavaScript", "GitHub API", "Vercel"],
+    url: "https://github.com/uniStark/gitprofilelens",
+    meta: "Live web app",
+    eyebrow: "Portfolio intelligence",
   },
   {
     num: "04",
-    name: "taobao-buyer",
+    name: "Fluent",
     description:
-      "Auto-purchase / 秒杀 on Taobao — built for milliseconds and resilience.",
-    tech: ["Java", "Automation"],
-    url: "https://github.com/uniStark/taobao-buyer",
-    meta: "★ 24",
+      "An AI language-learning kit that turns Claude Code into an adaptive tutor with spaced repetition and progress tracking.",
+    tech: ["Claude Code", "Python", "Bash"],
+    url: "https://github.com/uniStark/fluent",
+    meta: "Learning kit",
+    eyebrow: "Adaptive language practice",
   },
   {
     num: "05",
-    name: "Todos",
+    name: "starks_skill",
     description:
-      "A next-gen TypeScript todo list — opinionated, minimal, fast.",
-    tech: ["TypeScript", "Next.js"],
-    url: "https://github.com/uniStark/todos",
-    meta: "★ 4",
+      "A task-launcher skill for Claude Code and Codex with tiered workflow, PM-mode delegation, and optional review gates.",
+    tech: ["Shell", "Codex", "Claude Code"],
+    url: "https://github.com/uniStark/starks_skill",
+    meta: "Workflow tooling",
+    eyebrow: "Shipping discipline",
   },
 ];

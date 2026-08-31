@@ -1,7 +1,8 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
-import TechStack from "@/components/TechStack";
+import MissionStatement from "@/components/MissionStatement";
 import FeaturedProjects from "@/components/FeaturedProjects";
+import BuildTelemetry from "@/components/BuildTelemetry";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -12,8 +13,9 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <TechStack />
+        <MissionStatement />
         <FeaturedProjects />
+        <BuildTelemetry />
         <About />
         <Contact />
       </main>

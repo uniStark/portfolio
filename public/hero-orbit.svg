@@ -1,0 +1,92 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="960" y1="0" x2="960" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101B28"/>
+      <stop offset=".48" stop-color="#071016"/>
+      <stop offset="1" stop-color="#020404"/>
+    </linearGradient>
+    <radialGradient id="atmo" cx="0" cy="0" r="1" gradientTransform="translate(1372 328) rotate(104.7) scale(694 792)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B7F91" stop-opacity=".42"/>
+      <stop offset=".45" stop-color="#14313E" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#020404" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="horizon" cx="0" cy="0" r="1" gradientTransform="translate(1044 705) rotate(90) scale(226 830)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9CE6DA" stop-opacity=".55"/>
+      <stop offset=".28" stop-color="#3F9D9A" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#020404" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="960" y1="642" x2="960" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102329" stop-opacity=".9"/>
+      <stop offset=".36" stop-color="#071012" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#020404"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="1522" y1="228" x2="1522" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D6F5EC" stop-opacity=".74"/>
+      <stop offset=".6" stop-color="#84B6B0" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#1E3F40" stop-opacity=".1"/>
+    </linearGradient>
+    <filter id="blur24" x="-100" y="-100" width="2120" height="1280" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="blur6" x="-100" y="-100" width="2120" height="1280" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <pattern id="micro-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" stroke="#D9FFF6" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <rect width="1920" height="1080" fill="url(#atmo)"/>
+  <g fill="#D9FFF6">
+    <circle cx="131" cy="134" r="1.5" fill-opacity=".62"/>
+    <circle cx="240" cy="298" r="1" fill-opacity=".36"/>
+    <circle cx="396" cy="168" r="1.5" fill-opacity=".45"/>
+    <circle cx="519" cy="342" r="1" fill-opacity=".28"/>
+    <circle cx="689" cy="118" r="1" fill-opacity=".46"/>
+    <circle cx="813" cy="258" r="1.5" fill-opacity=".38"/>
+    <circle cx="1002" cy="121" r="1" fill-opacity=".55"/>
+    <circle cx="1127" cy="242" r="1.5" fill-opacity=".32"/>
+    <circle cx="1292" cy="88" r="1" fill-opacity=".55"/>
+    <circle cx="1459" cy="184" r="1.3" fill-opacity=".48"/>
+    <circle cx="1654" cy="112" r="1" fill-opacity=".33"/>
+    <circle cx="1813" cy="296" r="1.5" fill-opacity=".52"/>
+    <circle cx="1781" cy="452" r="1" fill-opacity=".3"/>
+    <circle cx="80" cy="512" r="1" fill-opacity=".34"/>
+    <circle cx="348" cy="476" r="1.2" fill-opacity=".26"/>
+  </g>
+  <g opacity=".36" filter="url(#blur24)">
+    <ellipse cx="1122" cy="692" rx="640" ry="44" fill="#8CE1D3"/>
+  </g>
+  <ellipse cx="1044" cy="708" rx="850" ry="120" fill="url(#horizon)"/>
+  <path d="M-120 1054C356 869 654 811 1008 804C1342 798 1601 858 2045 1048" stroke="#A4E5DA" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M-88 1014C398 860 685 826 1004 824C1356 821 1607 873 2015 1017" stroke="#A4E5DA" stroke-opacity=".16"/>
+  <path d="M13 968C433 848 717 840 1008 839C1325 838 1593 881 1916 971" stroke="#A4E5DA" stroke-opacity=".13"/>
+  <g opacity=".52">
+    <path d="M0 884L902 761L1920 869V1080H0V884Z" fill="url(#ground)"/>
+    <path d="M0 884L902 761L1920 869" stroke="#A4E5DA" stroke-opacity=".25"/>
+    <path d="M245 1080L921 765" stroke="#B4F2E7" stroke-opacity=".12"/>
+    <path d="M734 1080L963 765" stroke="#B4F2E7" stroke-opacity=".1"/>
+    <path d="M1380 1080L1035 765" stroke="#B4F2E7" stroke-opacity=".1"/>
+    <path d="M1814 1080L1083 774" stroke="#B4F2E7" stroke-opacity=".12"/>
+  </g>
+  <g opacity=".72">
+    <path d="M1487 249H1557L1586 780H1458L1487 249Z" fill="#071215" stroke="url(#tower)" stroke-width="2"/>
+    <path d="M1501 249L1473 780M1543 249L1571 780M1480 352H1564M1470 474H1575M1464 604H1580M1459 724H1585" stroke="url(#tower)" stroke-opacity=".72"/>
+    <path d="M1440 782H1603" stroke="#B8F2E8" stroke-opacity=".56" stroke-width="3"/>
+    <path d="M1519 180V249M1480 213H1559" stroke="#B8F2E8" stroke-opacity=".58"/>
+    <circle cx="1519" cy="180" r="4" fill="#7CE0D3" filter="url(#blur6)"/>
+  </g>
+  <g opacity=".28">
+    <path d="M1104 421H1165L1183 771H1086L1104 421Z" stroke="#9CD9D0"/>
+    <path d="M1117 421L1098 771M1152 421L1171 771M1094 567H1174M1089 681H1179" stroke="#9CD9D0" stroke-opacity=".65"/>
+    <path d="M1070 774H1197" stroke="#9CD9D0" stroke-width="2"/>
+  </g>
+  <g opacity=".35">
+    <path d="M482 645L988 595L1399 645" stroke="#7CE0D3" stroke-opacity=".55"/>
+    <path d="M606 644L670 608L726 642M786 627L842 596L900 625M1047 610L1106 598L1160 622" stroke="#B8F2E8" stroke-opacity=".65"/>
+  </g>
+  <path d="M-180 672C368 404 879 407 1277 530C1568 620 1774 627 2100 456" stroke="#9BE9DE" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M-110 725C390 506 844 472 1246 568C1582 648 1784 674 2040 578" stroke="#9BE9DE" stroke-opacity=".1"/>
+  <path d="M0 0H1920V1080H0V0Z" fill="url(#micro-grid)" opacity=".26"/>
+  <rect width="1920" height="1080" fill="url(#ground)" opacity=".2"/>
+</svg>
