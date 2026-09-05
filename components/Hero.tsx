@@ -1,3 +1,5 @@
+import ParticleField from "@/components/ParticleField";
+
 export default function Hero() {
   return (
     <section
@@ -10,6 +12,7 @@ export default function Hero() {
         className="absolute inset-0 z-0 scale-[1.02] bg-cover bg-[center_62%]"
         style={{ backgroundImage: "url('/hero-orbit.svg')" }}
       />
+      <ParticleField />
 
       {/* Separate scrims keep the type readable over both bright and dark artwork. */}
       <div
