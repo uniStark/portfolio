@@ -39,17 +39,20 @@ export default function ParticleField() {
 
     const pointer = new THREE.Vector2();
     const target = new THREE.Vector2();
+    let pulse = 0;
     const onPointerMove = (event: PointerEvent) => {
       target.x = (event.clientX / window.innerWidth - 0.5) * 2;
       target.y = (event.clientY / window.innerHeight - 0.5) * 2;
     };
     window.addEventListener("pointermove", onPointerMove, { passive: true });
+    const onPointerDown = () => { pulse = 1; };
+    window.addEventListener("pointerdown", onPointerDown, { passive: true });
     const resize = () => { const width = mount.clientWidth || window.innerWidth; const height = mount.clientHeight || window.innerHeight; camera.aspect = width / height; camera.updateProjectionMatrix(); renderer.setSize(width, height, false); };
     resize(); window.addEventListener("resize", resize);
     let frame = 0;
-    const animate = () => { frame = requestAnimationFrame(animate); pointer.lerp(target, 0.035); particles.rotation.y += 0.0007; particles.rotation.x = pointer.y * 0.035; particles.position.x = pointer.x * 0.12; particles.position.y = -pointer.y * 0.08; renderer.render(scene, camera); };
+    const animate = () => { frame = requestAnimationFrame(animate); pointer.lerp(target, 0.035); pulse *= 0.94; particles.rotation.y += 0.0007 + pulse * 0.025; particles.rotation.x = pointer.y * 0.035; particles.position.x = pointer.x * 0.12; particles.position.y = -pointer.y * 0.08; material.size = 0.026 + pulse * 0.04; material.opacity = 0.72 + pulse * 0.2; renderer.render(scene, camera); };
     animate();
-    return () => { cancelAnimationFrame(frame); window.removeEventListener("pointermove", onPointerMove); window.removeEventListener("resize", resize); geometry.dispose(); material.dispose(); renderer.dispose(); mount.removeChild(renderer.domElement); };
+    return () => { cancelAnimationFrame(frame); window.removeEventListener("pointermove", onPointerMove); window.removeEventListener("pointerdown", onPointerDown); window.removeEventListener("resize", resize); geometry.dispose(); material.dispose(); renderer.dispose(); mount.removeChild(renderer.domElement); };
   }, []);
 
   return <div ref={mountRef} aria-hidden="true" className="pointer-events-none absolute inset-0 z-[4] opacity-80" />;

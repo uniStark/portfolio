@@ -13,6 +13,11 @@ export default function Hero() {
         style={{ backgroundImage: "url('/hero-orbit.svg')" }}
       />
       <ParticleField />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-[5] overflow-hidden">
+        <div className="absolute left-[58%] top-[18%] size-[clamp(18rem,42vw,42rem)] -translate-x-1/2 rounded-full border border-accent/20 shadow-[0_0_100px_rgba(124,224,211,0.08)]" />
+        <div className="absolute left-[58%] top-[18%] size-[clamp(12rem,28vw,28rem)] -translate-x-1/2 rounded-full border border-white/10" />
+        <div className="absolute left-[58%] top-[18%] size-2 -translate-x-1/2 rounded-full bg-accent shadow-[0_0_30px_8px_rgba(124,224,211,0.7)]" />
+      </div>
 
       {/* Separate scrims keep the type readable over both bright and dark artwork. */}
       <div
@@ -55,6 +60,9 @@ export default function Hero() {
             <h1 className="text-balance text-[clamp(4.5rem,13vw,11rem)] font-medium leading-[0.78] tracking-[-0.07em] text-white drop-shadow-[0_5px_30px_rgba(0,0,0,0.45)]">
               Stark<span className="text-accent">.</span>
             </h1>
+            <p className="mt-5 max-w-xl font-mono text-[10px] uppercase tracking-[0.25em] text-white/45">
+              Human intelligence × machine velocity
+            </p>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/75 md:mt-10 md:text-2xl md:leading-snug">
               AI engineer and founder building useful systems, creative tools,
               and the next mission worth shipping.
@@ -93,6 +101,10 @@ export default function Hero() {
               <div>
                 <dt className="text-white/40">Signal</dt>
                 <dd className="mt-1 text-accent">Open to collaboration</dd>
+              </div>
+              <div className="mt-8 border-t border-white/15 pt-4">
+                <dt className="text-white/40">Interaction</dt>
+                <dd className="mt-1 text-white/80">Move · click · explore</dd>
               </div>
             </dl>
           </aside>
