@@ -9,10 +9,16 @@ export default function ParticleField() {
   useEffect(() => {
     const mount = mountRef.current;
     if (!mount) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 100);
     camera.position.z = 7;
-    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: "high-performance" });
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: "high-performance" });
+    } catch {
+      return;
+    }
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.8));
     renderer.setClearColor(0x000000, 0);
     mount.appendChild(renderer.domElement);
